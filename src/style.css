@@ -1,0 +1,34 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+/* 使用 daisyUI 默认主题，整体视觉交给组件库控制 */
+
+:root {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-size: 17px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: transparent;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+/* 让每条线路的 Steps 使用自定义颜色，但不影响站点文字颜色 */
+.steps .step-primary::before,
+.steps .step-primary::after {
+  background-color: var(--line-color);
+  border-color: var(--line-color);
+}
+
